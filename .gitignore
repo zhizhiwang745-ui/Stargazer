@@ -1,0 +1,15 @@
+# 历史打包快照（含多个超限大文件，保留在本地）
+/check/
+
+# 可再生的渲染缓存与临时产物
+/bridge/frames/
+__pycache__/
+*.blend1
+*.log
+
+# 超过 GitHub 单文件 100MiB 硬限制，无法入库（见 README「发布物获取」）
+/StarDuet/club.dat
+/StarDuet/flight.dat
+/StarDuet/runtime/Godot_v4.7.2-stable_win64.exe
+/Stargazer-V8-Windows.zip
+/Stargazer.mp4
